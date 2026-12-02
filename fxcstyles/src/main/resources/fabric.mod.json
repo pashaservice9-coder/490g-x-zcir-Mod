@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "fxcstyles",
+	"version": "${version}",
+	"name": "490g x zcir",
+	"description": "Die Styles-Mod für deine Packs: Texturen pro Item aus verschiedenen Packs mischen, Kill-Animationen, Totem-Pop, Sound-Filter und eigenes Menü-Design. Menü mit Taste O.",
+	"authors": ["Flex1on"],
+	"contributors": ["Claude"],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/fxcstyles/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["de.flex1on.fxcstyles.FxcStylesClient"]
+	},
+	"mixins": ["fxcstyles.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,492 @@
+{
+ "_info": "Kategorien der Styles-Mod. 'items' = Item-IDs (Textur, Modell, Item-Definition inkl. Varianten wie bow_pulling_0), 'blocks' = Block-IDs (zusätzlich Blockstates), 'extra' = Regex relativ zu assets/minecraft/. Reihenfolge = Reihenfolge in der Leiste.",
+ "categories": [
+  {
+   "id": "sword",
+   "de": "Schwert",
+   "en": "Sword",
+   "icon": "netherite_sword",
+   "group": "gear",
+   "items": [
+    "wooden_sword",
+    "stone_sword",
+    "copper_sword",
+    "iron_sword",
+    "golden_sword",
+    "diamond_sword",
+    "netherite_sword"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "axe",
+   "de": "Axt",
+   "en": "Axe",
+   "icon": "netherite_axe",
+   "group": "gear",
+   "items": [
+    "wooden_axe",
+    "stone_axe",
+    "copper_axe",
+    "iron_axe",
+    "golden_axe",
+    "diamond_axe",
+    "netherite_axe"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "pickaxe",
+   "de": "Spitzhacke",
+   "en": "Pickaxe",
+   "icon": "netherite_pickaxe",
+   "group": "gear",
+   "items": [
+    "wooden_pickaxe",
+    "stone_pickaxe",
+    "copper_pickaxe",
+    "iron_pickaxe",
+    "golden_pickaxe",
+    "diamond_pickaxe",
+    "netherite_pickaxe"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "mace",
+   "de": "Streitkolben",
+   "en": "Mace",
+   "icon": "mace",
+   "group": "gear",
+   "items": [
+    "mace"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "spear",
+   "de": "Speer",
+   "en": "Spear",
+   "icon": "netherite_spear",
+   "group": "gear",
+   "items": [
+    "wooden_spear",
+    "stone_spear",
+    "copper_spear",
+    "iron_spear",
+    "golden_spear",
+    "diamond_spear",
+    "netherite_spear"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "bow",
+   "de": "Bogen",
+   "en": "Bow",
+   "icon": "bow",
+   "group": "gear",
+   "items": [
+    "bow"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "crossbow",
+   "de": "Armbrust",
+   "en": "Crossbow",
+   "icon": "crossbow",
+   "group": "gear",
+   "items": [
+    "crossbow"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "trident",
+   "de": "Dreizack",
+   "en": "Trident",
+   "icon": "trident",
+   "group": "gear",
+   "items": [
+    "trident"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/trident(_riptide)?\\.png"
+   ]
+  },
+  {
+   "id": "shield",
+   "de": "Schild",
+   "en": "Shield",
+   "icon": "shield",
+   "group": "gear",
+   "items": [
+    "shield"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/shield/[a-z0-9_]+\\.png",
+    "textures/entity/shield_base(_nopattern)?\\.png"
+   ]
+  },
+  {
+   "id": "armor",
+   "de": "Rüstung",
+   "en": "Armor",
+   "icon": "netherite_chestplate",
+   "group": "gear",
+   "items": [
+    "leather_helmet",
+    "leather_chestplate",
+    "leather_leggings",
+    "leather_boots",
+    "chainmail_helmet",
+    "chainmail_chestplate",
+    "chainmail_leggings",
+    "chainmail_boots",
+    "copper_helmet",
+    "copper_chestplate",
+    "copper_leggings",
+    "copper_boots",
+    "iron_helmet",
+    "iron_chestplate",
+    "iron_leggings",
+    "iron_boots",
+    "golden_helmet",
+    "golden_chestplate",
+    "golden_leggings",
+    "golden_boots",
+    "diamond_helmet",
+    "diamond_chestplate",
+    "diamond_leggings",
+    "diamond_boots",
+    "netherite_helmet",
+    "netherite_chestplate",
+    "netherite_leggings",
+    "netherite_boots",
+    "turtle_helmet"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/equipment/humanoid(_leggings)?/[a-z0-9_]+\\.png"
+   ]
+  },
+  {
+   "id": "elytra",
+   "de": "Elytra",
+   "en": "Elytra",
+   "icon": "elytra",
+   "group": "gear",
+   "items": [
+    "elytra"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/equipment/wings/elytra\\.png"
+   ]
+  },
+  {
+   "id": "fishing_rod",
+   "de": "Angel",
+   "en": "Fishing Rod",
+   "icon": "fishing_rod",
+   "group": "gear",
+   "items": [
+    "fishing_rod"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/fishing_hook\\.png"
+   ]
+  },
+  {
+   "id": "totem",
+   "de": "Totem",
+   "en": "Totem",
+   "icon": "totem_of_undying",
+   "group": "items",
+   "items": [
+    "totem_of_undying"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "ender_pearl",
+   "de": "Enderperle",
+   "en": "Ender Pearl",
+   "icon": "ender_pearl",
+   "group": "items",
+   "items": [
+    "ender_pearl"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "end_crystal",
+   "de": "Endkristall",
+   "en": "End Crystal",
+   "icon": "end_crystal",
+   "group": "items",
+   "items": [
+    "end_crystal"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/end_crystal/[a-z0-9_]+\\.png"
+   ]
+  },
+  {
+   "id": "golden_apple",
+   "de": "Goldapfel",
+   "en": "Golden Apple",
+   "icon": "golden_apple",
+   "group": "items",
+   "items": [
+    "golden_apple"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "enchanted_golden_apple",
+   "de": "Verzauberter Goldapfel",
+   "en": "Enchanted Golden Apple",
+   "icon": "enchanted_golden_apple",
+   "group": "items",
+   "items": [
+    "enchanted_golden_apple"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "potions",
+   "de": "Tränke",
+   "en": "Potions",
+   "icon": "splash_potion",
+   "group": "items",
+   "items": [
+    "potion",
+    "splash_potion",
+    "lingering_potion"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "experience_bottle",
+   "de": "XP-Flasche",
+   "en": "XP Bottle",
+   "icon": "experience_bottle",
+   "group": "items",
+   "items": [
+    "experience_bottle"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/experience_orb\\.png"
+   ]
+  },
+  {
+   "id": "wind_charge",
+   "de": "Windkugel",
+   "en": "Wind Charge",
+   "icon": "wind_charge",
+   "group": "items",
+   "items": [
+    "wind_charge"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/projectiles/wind_charge\\.png"
+   ]
+  },
+  {
+   "id": "respawn_anchor",
+   "de": "Respawn-Anker",
+   "en": "Respawn Anchor",
+   "icon": "respawn_anchor",
+   "group": "items",
+   "items": [],
+   "blocks": [
+    "respawn_anchor"
+   ],
+   "extra": []
+  },
+  {
+   "id": "obsidian",
+   "de": "Obsidian",
+   "en": "Obsidian",
+   "icon": "obsidian",
+   "group": "items",
+   "items": [],
+   "blocks": [
+    "obsidian",
+    "crying_obsidian"
+   ],
+   "extra": []
+  },
+  {
+   "id": "glowstone",
+   "de": "Glowstone",
+   "en": "Glowstone",
+   "icon": "glowstone",
+   "group": "items",
+   "items": [],
+   "blocks": [
+    "glowstone"
+   ],
+   "extra": []
+  },
+  {
+   "id": "firework",
+   "de": "Feuerwerk",
+   "en": "Firework",
+   "icon": "firework_rocket",
+   "group": "items",
+   "items": [
+    "firework_rocket",
+    "firework_star"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "arrows",
+   "de": "Pfeile",
+   "en": "Arrows",
+   "icon": "arrow",
+   "group": "items",
+   "items": [
+    "arrow",
+    "spectral_arrow",
+    "tipped_arrow"
+   ],
+   "blocks": [],
+   "extra": [
+    "textures/entity/projectiles/(arrow|spectral_arrow|tipped_arrow)\\.png"
+   ]
+  },
+  {
+   "id": "cobweb",
+   "de": "Spinnweben",
+   "en": "Cobweb",
+   "icon": "cobweb",
+   "group": "items",
+   "items": [],
+   "blocks": [
+    "cobweb"
+   ],
+   "extra": []
+  },
+  {
+   "id": "golden_carrot",
+   "de": "Goldene Karotte",
+   "en": "Golden Carrot",
+   "icon": "golden_carrot",
+   "group": "items",
+   "items": [
+    "golden_carrot"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "steak",
+   "de": "Steak",
+   "en": "Steak",
+   "icon": "cooked_beef",
+   "group": "items",
+   "items": [
+    "cooked_beef"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "chorus_fruit",
+   "de": "Chorusfrucht",
+   "en": "Chorus Fruit",
+   "icon": "chorus_fruit",
+   "group": "items",
+   "items": [
+    "chorus_fruit"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "buckets",
+   "de": "Eimer",
+   "en": "Buckets",
+   "icon": "water_bucket",
+   "group": "items",
+   "items": [
+    "bucket",
+    "water_bucket",
+    "lava_bucket"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "flint_and_steel",
+   "de": "Feuerzeug",
+   "en": "Flint and Steel",
+   "icon": "flint_and_steel",
+   "group": "items",
+   "items": [
+    "flint_and_steel"
+   ],
+   "blocks": [],
+   "extra": []
+  },
+  {
+   "id": "tnt",
+   "de": "TNT",
+   "en": "TNT",
+   "icon": "tnt",
+   "group": "items",
+   "items": [],
+   "blocks": [
+    "tnt"
+   ],
+   "extra": []
+  },
+  {
+   "id": "hearts",
+   "de": "Herzen (HUD)",
+   "en": "Hearts (HUD)",
+   "icon": "poppy",
+   "group": "items",
+   "items": [],
+   "blocks": [],
+   "extra": [
+    "textures/gui/sprites/hud/heart/[a-z0-9_]+\\.png(\\.mcmeta)?"
+   ]
+  },
+  {
+   "id": "crosshair",
+   "de": "Fadenkreuz",
+   "en": "Crosshair",
+   "icon": "spyglass",
+   "group": "items",
+   "items": [],
+   "blocks": [],
+   "extra": [
+    "textures/gui/sprites/hud/crosshair[a-z0-9_]*\\.png(\\.mcmeta)?"
+   ]
+  }
+ ]
+}
